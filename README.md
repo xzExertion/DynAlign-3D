@@ -40,12 +40,3 @@ The manuscript reports mAP at a 3D IoU threshold of 0.25, averaged over 20 evalu
 
 Installation, dataset preprocessing, training, evaluation, and checkpoint instructions are pending. The settings above document the experiments reported in the manuscript.
 
-## Citation
-
-```bibtex
-@unpublished{gan_dynalign3d,
-  title  = {{DynAlign-3D}: Dynamic Geometry-Guided Cross-Modal Alignment for Open-Vocabulary 3D Object Detection},
-  author = {Gan, Xiaozheng and Song, Chengtian and Xu, Keyu and Deng, Mengqian and Xie, Yue},
-  note   = {Manuscript}
-}
-```
