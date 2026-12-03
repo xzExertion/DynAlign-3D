@@ -28,7 +28,10 @@ The manuscript reports mAP at a 3D IoU threshold of 0.25, averaged over 20 evalu
 | **DynAlign-3D** | **21.66** | **20.39** |
 
 ## Visualization
-(./image/detection_result4.pdf)
+
+![Qualitative 3D object detection results of DynAlign-3D](./image/detection_result4.png)
+
+[View the full-resolution PDF](./image/detection_result4.pdf)
 ## Data and experimental setup
 
 - **Datasets:** [SUN RGB-D](https://rgbd.cs.princeton.edu/) and [ScanNetV2](https://www.scan-net.org/).
