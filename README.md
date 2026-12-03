@@ -27,6 +27,8 @@ The manuscript reports mAP at a 3D IoU threshold of 0.25, averaged over 20 evalu
 | OV-3DET (baseline) | 20.46 | 18.02 |
 | **DynAlign-3D** | **21.66** | **20.39** |
 
+## Visualization
+
 ## Data and experimental setup
 
 - **Datasets:** [SUN RGB-D](https://rgbd.cs.princeton.edu/) and [ScanNetV2](https://www.scan-net.org/).
