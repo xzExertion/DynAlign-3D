@@ -1,0 +1,91 @@
+Evaluate 
+Timestamp: 2026-08-04_22-50-12
+AP@0.25: 0.21659676730632782
+==========
+mAP0.25, mAP0.50: 21.66, 4.32
+AR0.25, AR0.50: 63.77, 16.50
+-----
+IOU Thresh=0.25
+chair Average Precision: 41.50
+table Average Precision: 24.65
+pillow Average Precision: 11.57
+desk Average Precision: 14.43
+bed Average Precision: 67.79
+sofa Average Precision: 39.80
+lamp Average Precision: 13.74
+garbage_bin Average Precision: 16.66
+cabinet Average Precision: 0.61
+sink Average Precision: 24.04
+night_stand Average Precision: 29.12
+stool Average Precision: 4.32
+bookshelf Average Precision: 1.88
+dresser Average Precision: 5.73
+toilet Average Precision: 75.97
+fridge Average Precision: 12.17
+microwave Average Precision: 1.48
+counter Average Precision: 0.07
+bathtub Average Precision: 47.40
+scanner Average Precision: 0.24
+chair Recall: 73.25
+table Recall: 74.72
+pillow Recall: 51.32
+desk Recall: 64.29
+bed Recall: 87.48
+sofa Recall: 80.28
+lamp Recall: 59.16
+garbage_bin Recall: 60.66
+cabinet Recall: 45.95
+sink Recall: 66.30
+night_stand Recall: 74.41
+stool Recall: 53.85
+bookshelf Recall: 33.44
+dresser Recall: 70.37
+toilet Recall: 93.38
+fridge Recall: 69.81
+microwave Recall: 40.00
+counter Recall: 45.12
+bathtub Recall: 73.08
+scanner Recall: 58.49
+-----
+IOU Thresh=0.5
+chair Average Precision: 11.59
+table Average Precision: 2.89
+pillow Average Precision: 0.21
+desk Average Precision: 0.23
+bed Average Precision: 24.34
+sofa Average Precision: 0.46
+lamp Average Precision: 1.89
+garbage_bin Average Precision: 2.96
+cabinet Average Precision: 0.01
+sink Average Precision: 1.78
+night_stand Average Precision: 7.30
+stool Average Precision: 0.13
+bookshelf Average Precision: 0.00
+dresser Average Precision: 0.09
+toilet Average Precision: 26.77
+fridge Average Precision: 3.12
+microwave Average Precision: 0.01
+counter Average Precision: 0.00
+bathtub Average Precision: 2.53
+scanner Average Precision: 0.03
+chair Recall: 30.51
+table Recall: 18.85
+pillow Recall: 5.27
+desk Recall: 9.39
+bed Recall: 40.88
+sofa Recall: 13.30
+lamp Recall: 14.11
+garbage_bin Recall: 15.38
+cabinet Recall: 7.62
+sink Recall: 13.54
+night_stand Recall: 27.95
+stool Recall: 6.73
+bookshelf Recall: 1.67
+dresser Recall: 12.96
+toilet Recall: 52.32
+fridge Recall: 24.53
+microwave Recall: 2.11
+counter Recall: 2.44
+bathtub Recall: 15.38
+scanner Recall: 15.09
+==========
