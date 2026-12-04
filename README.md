@@ -8,6 +8,11 @@ DynAlign-3D transfers semantic knowledge from pretrained vision-language models 
 
 ## Method
 
+![overall architecture](./3detection/Assets/over_flow.png)
+
+
+3detection/Assets/over_flow.png
+
 DynAlign-3D uses a 3DETR backbone to generate category-independent 3D proposals. Five components guide cross-modal learning:
 
 | Component | Role |
@@ -31,7 +36,6 @@ The manuscript reports mAP at a 3D IoU threshold of 0.25, averaged over 20 evalu
 
 ![Qualitative 3D object detection results of DynAlign-3D](./image/detection_result4.png)
 
-[View the full-resolution PDF](./image/detection_result4.pdf)
 ## Data and experimental setup
 
 - **Datasets:** [SUN RGB-D](https://rgbd.cs.princeton.edu/) and [ScanNetV2](https://www.scan-net.org/).
